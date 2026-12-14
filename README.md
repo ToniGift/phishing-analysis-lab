@@ -2,7 +2,7 @@
 
 A SOC portfolio project by ToniGift: repeatable email triage, evidence-based verdicts, and concise handoffs to a Tier 2 analyst.
 
-**Status: foundation built; 0/12 real-world email investigations completed.** One synthetic practice case is included separately. No live samples have been downloaded. VM setup and real-sample analysis are pending. This project does not claim that external scans or incident response actions have been performed.
+**Status: foundation built; 4/12 real-world email investigations completed.** One synthetic practice case is included separately. No live samples have been downloaded. VM setup and real-sample analysis are pending. This project does not claim that external scans or incident response actions have been performed.
 
 ## Start here
 
