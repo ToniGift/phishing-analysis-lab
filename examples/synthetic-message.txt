@@ -1,0 +1,28 @@
+From: "Example IT Support" <support@notice.example>
+To: analyst@example.invalid
+Reply-To: help@reply.example
+Return-Path: <bounce@mailer.example>
+Subject: SYNTHETIC EXERCISE - Account verification
+Date: Mon, 14 Dec 2026 10:00:00 +0000
+Message-ID: <synthetic-demo-01@mailer.example>
+Received: from sender.example (sender.example [192.0.2.10]) by receiver.example with ESMTP; Mon, 14 Dec 2026 10:00:00 +0000
+Authentication-Results: receiver.example; spf=fail smtp.mailfrom=mailer.example; dkim=none; dmarc=fail header.from=notice.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="synthetic-demo-boundary"
+
+--synthetic-demo-boundary
+Content-Type: text/plain; charset=utf-8
+
+SYNTHETIC TRAINING DATA. No real organization or victim.
+Verify your account immediately or access will expire.
+https://login.example/verify?campaign=demo
+
+--synthetic-demo-boundary
+Content-Type: text/html; charset=utf-8
+
+<html><body><p>SYNTHETIC TRAINING DATA.</p>
+<p>Verify immediately or access will expire.</p>
+<a href="https://login.example/verify?campaign=demo">https://portal.example/</a>
+<img src="https://pixel.example/open?id=demo" width="1" height="1" alt="">
+</body></html>
+--synthetic-demo-boundary--

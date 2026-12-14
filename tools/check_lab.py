@@ -1,0 +1,64 @@
+#!/usr/bin/env python3
+"""One-command local verification. Uses synthetic fixtures only."""
+import csv
+import hashlib
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def check_content():
+    checked = 0
+    for folder in ("checklist", "docs", "examples", "reports", "templates", "tools"):
+        for document in (ROOT / folder).rglob("*.md"):
+            for target in re.findall(r"\]\(([^)]+)\)", document.read_text(encoding="utf-8")):
+                if "://" in target or target.startswith("#"):
+                    continue
+                path = (document.parent / target.split("#")[0]).resolve()
+                if not path.is_relative_to(ROOT) or not path.exists():
+                    raise ValueError(f"Broken or external local link in {document.relative_to(ROOT)}")
+                checked += 1
+    fixture = ROOT / "examples" / "synthetic-message.txt"
+    fixture_hash = hashlib.sha256(fixture.read_bytes()).hexdigest()
+    output = json.loads((ROOT / "examples" / "demo-output.json").read_text(encoding="utf-8"))
+    if output["message_sha256"] != fixture_hash:
+        raise ValueError("Synthetic demo output has a stale message hash")
+    if fixture_hash not in (ROOT / "examples" / "demo-report.md").read_text(encoding="utf-8"):
+        raise ValueError("Synthetic report has a stale message hash")
+    cases = sorted((ROOT / "reports").glob("case-*.md"))
+    if len(cases) != 12:
+        raise ValueError("Expected twelve real-case planning/report records")
+    with (ROOT / "iocs" / "iocs.csv").open(encoding="utf-8", newline="") as handle:
+        reader = csv.DictReader(handle)
+        if reader.fieldnames != ["case_id", "indicator_type", "defanged_value", "role", "evidence_id", "observed_at_utc", "confidence", "notes"]:
+            raise ValueError("Unexpected IOC register columns")
+        for row in reader:
+            if any(not value for key, value in row.items() if key != "notes"):
+                raise ValueError("Incomplete IOC register row")
+            if re.search(r"https?://", row["defanged_value"], re.I):
+                raise ValueError("Live HTTP(S) URL in real IOC register")
+    pending = sum("**Status:** Pending" in path.read_text(encoding="utf-8") for path in cases)
+    print(f"PASS content: {checked} local links, demo hashes, IOC schema; {pending}/12 real cases pending.", flush=True)
+
+
+def main():
+    try:
+        check_content()
+        for command in (
+            [sys.executable, "-m", "unittest", "discover", "-s", "tests", "-v"],
+            [sys.executable, "tools/smoke_test.py"],
+        ):
+            subprocess.run(command, cwd=ROOT, check=True, timeout=120)
+        print("ALL LAB CHECKS PASSED. This does not certify report privacy or real-case conclusions.")
+        return 0
+    except (OSError, ValueError, subprocess.SubprocessError) as error:
+        print(f"LAB CHECK FAILED: {error}", file=sys.stderr)
+        return 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-14T21:33:14.950668+00:00",
+  "message_sha256": "8ec465a6e7df83f3dc4dfc3adfa36875e9a826fef76dc460d56b07f923bef954",
+  "message_size_bytes": 1208,
+  "privacy": "PRIVATE: defanged evidence still requires manual PII/token review.",
+  "headers": {
+    "From": [
+      "Example IT Support <support[@]notice[.]example>"
+    ],
+    "To": [
+      "analyst[@]example[.]invalid"
+    ],
+    "Cc": [],
+    "Reply-To": [
+      "help[@]reply[.]example"
+    ],
+    "Return-Path": [
+      "<bounce[@]mailer[.]example>"
+    ],
+    "Subject": [
+      "SYNTHETIC EXERCISE - Account verification"
+    ],
+    "Date": [
+      "Mon, 14 Dec 2026 10:00:00 +0000"
+    ],
+    "Message-ID": [
+      "<synthetic-demo-01[@]mailer[.]example>"
+    ],
+    "Received": [
+      "from sender[.]example (sender[.]example [192[.]0[.]2[.]10]) by receiver[.]example with ESMTP; Mon, 14 Dec 2026 10:00:00 +0000"
+    ],
+    "Authentication-Results": [
+      "receiver[.]example; spf=fail smtp[.]mailfrom=mailer[.]example; dkim=none; dmarc=fail header[.]from=notice[.]example"
+    ],
+    "ARC-Authentication-Results": [],
+    "Received-SPF": [],
+    "DKIM-Signature": []
+  },
+  "authentication": {
+    "status": "not independently verified",
+    "reported_headers_present": true,
+    "note": "An absent header is not a fail. Establish receiver trust before using reported results."
+  },
+  "urls": [
+    {
+      "url": "hxxps://login[.]example/verify?campaign=demo",
+      "host": "login[.]example",
+      "occurrences": [
+        {
+          "part": 2,
+          "location": "text"
+        },
+        {
+          "part": 3,
+          "location": "a.href"
+        },
+        {
+          "part": 3,
+          "location": "text"
+        }
+      ]
+    },
+    {
+      "url": "hxxps://pixel[.]example/open?id=demo",
+      "host": "pixel[.]example",
+      "occurrences": [
+        {
+          "part": 3,
+          "location": "img.src"
+        },
+        {
+          "part": 3,
+          "location": "text"
+        }
+      ]
+    },
+    {
+      "url": "hxxps://portal[.]example/",
+      "host": "portal[.]example",
+      "occurrences": [
+        {
+          "part": 3,
+          "location": "text"
+        }
+      ]
+    }
+  ],
+  "html_references": [
+    {
+      "part": 3,
+      "tag": "a",
+      "attribute": "href",
+      "value": "hxxps://login[.]example/verify?campaign=demo"
+    },
+    {
+      "part": 3,
+      "tag": "img",
+      "attribute": "src",
+      "value": "hxxps://pixel[.]example/open?id=demo"
+    }
+  ],
+  "attachments": [],
+  "mime_defects": [],
+  "limitations": [
+    "No network requests, DNS, authentication validation, reputation checks, or verdict.",
+    "No HTML rendering, QR decoding, redirect expansion, attachment export, or execution.",
+    "URL extraction is heuristic: relative URLs, CSS, scripts, obfuscation and non-HTTP schemes may need manual review.",
+    "Text URL trailing punctuation may be trimmed; compare candidates against original evidence.",
+    "HTML reference attributes are retained as text, including relative and non-HTTP references.",
+    "Defanging is best effort, not anonymization; do not publish JSON without review."
+  ]
+}
