@@ -13,15 +13,17 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def check_content():
     checked = 0
-    for folder in ("checklist", "docs", "examples", "reports", "templates", "tools"):
-        for document in (ROOT / folder).rglob("*.md"):
-            for target in re.findall(r"\]\(([^)]+)\)", document.read_text(encoding="utf-8")):
-                if "://" in target or target.startswith("#"):
-                    continue
-                path = (document.parent / target.split("#")[0]).resolve()
-                if not path.is_relative_to(ROOT) or not path.exists():
-                    raise ValueError(f"Broken or external local link in {document.relative_to(ROOT)}")
-                checked += 1
+    documents = [ROOT / "README.md"]
+    for folder in ("checklist", "docs", "examples", "reports", "templates", "tools", "infra"):
+        documents.extend((ROOT / folder).rglob("*.md"))
+    for document in documents:
+        for target in re.findall(r"\]\(([^)]+)\)", document.read_text(encoding="utf-8")):
+            if "://" in target or target.startswith("#"):
+                continue
+            path = (document.parent / target.split("#")[0]).resolve()
+            if not path.is_relative_to(ROOT) or not path.exists():
+                raise ValueError(f"Broken or external local link in {document.relative_to(ROOT)}")
+            checked += 1
     fixture = ROOT / "examples" / "synthetic-message.txt"
     fixture_hash = hashlib.sha256(fixture.read_bytes()).hexdigest()
     output = json.loads((ROOT / "examples" / "demo-output.json").read_text(encoding="utf-8"))
@@ -32,6 +34,18 @@ def check_content():
     cases = sorted((ROOT / "reports").glob("case-*.md"))
     if len(cases) != 12:
         raise ValueError("Expected twelve real-case planning/report records")
+    complete = {}
+    for path in cases:
+        report = path.read_text(encoding="utf-8")
+        if "**Status:** Complete" in report:
+            match = re.search(r"\*\*(?:Acquired message|Message) SHA256:\*\*\s+`([a-f0-9]{64})`", report)
+            if not match:
+                raise ValueError(f"Completed report {path.name} requires a 64-character message SHA256")
+            complete[path.stem] = match.group(1)
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    count = re.search(r"Status:.*?([0-9]+)/12 real-world email investigations completed", readme)
+    if not count or int(count.group(1)) != len(complete):
+        raise ValueError("README completion count does not match completed case reports")
     with (ROOT / "iocs" / "iocs.csv").open(encoding="utf-8", newline="") as handle:
         reader = csv.DictReader(handle)
         if reader.fieldnames != ["case_id", "indicator_type", "defanged_value", "role", "evidence_id", "observed_at_utc", "confidence", "notes"]:
@@ -41,8 +55,13 @@ def check_content():
                 raise ValueError("Incomplete IOC register row")
             if re.search(r"https?://", row["defanged_value"], re.I):
                 raise ValueError("Live HTTP(S) URL in real IOC register")
+            case_key = row["case_id"].lower()
+            if case_key not in complete:
+                raise ValueError("IOC register refers to a case without a completed report")
+            if row["indicator_type"] == "message_sha256" and row["defanged_value"] != complete[case_key]:
+                raise ValueError("IOC message identifier differs from its report SHA256")
     pending = sum("**Status:** Pending" in path.read_text(encoding="utf-8") for path in cases)
-    print(f"PASS content: {checked} local links, demo hashes, IOC schema; {pending}/12 real cases pending.", flush=True)
+    print(f"PASS content: {checked} local links, demo hashes, IOC/report consistency; {len(complete)}/12 complete, {pending}/12 pending.", flush=True)
 
 
 def main():

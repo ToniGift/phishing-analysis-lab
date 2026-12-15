@@ -36,8 +36,16 @@ The CLI also generated [synthetic demonstration output](../examples/demo-output.
 - After restore, the guest booted with no network adapter and the Xfce graphical login and desktop were verified.
 - `python tools/check_vm.py` passed all ten checks: clipboard, drag-and-drop, USB and remote display disabled; networking absent/disconnected; no shared folders or NAT forwarding; serial ports disabled; no setup ISO attached; baseline snapshot present.
 
-The serial setup log was used only for clean provisioning and synthetic checks, then serial output was disabled before evidence acquisition. No real emails or attachments were downloaded, rendered, executed or submitted to external providers.
+The serial setup log was used only for clean provisioning and synthetic checks, then serial output was disabled before evidence acquisition. That setup-validation stage used no real emails. Real collection messages were subsequently acquired inside the guest for the case reports below; no message-derived destination or attachment was executed or submitted to an external provider.
 
 The post-restore test command and loopback-only network state were captured directly from the VM on 2026-12-14:
 
 ![Synthetic tests passed inside the restored offline Ubuntu VM](screenshots/offline-tests.png)
+
+## Seven real-case static investigations
+
+On 2026-12-15, CASE-01, CASE-02, CASE-04, CASE-07, CASE-08, CASE-11 and CASE-12 were reviewed inside the offline guest. Their source revision and acquired-message SHA256 values are recorded in each report. These seven messages had no attachments; attachment-tool availability and synthetic attachment-hashing tests must not be presented as real malicious-attachment analysis.
+
+The public [CASE-01 URL screenshot](screenshots/case01-url-review.png) shows defanged static evidence only. Recipient identities, private routing values and sensitive tracking strings are excluded from published evidence. Five case slots remain pending.
+
+Publication checks now require the README completion count to match completed reports, a valid 64-character message hash in every completed report, and consistency between report hashes and the indicator register.

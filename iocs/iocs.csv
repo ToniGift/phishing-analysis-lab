@@ -1,1 +1,16 @@
 case_id,indicator_type,defanged_value,role,evidence_id,observed_at_utc,confidence,notes
+CASE-01,message_sha256,67eef5d507d212f551052d778732ee86ee48a17ecd686b4e0ba78f00493ddf11,Acquired collection-message identifier,CASE-01-E01,2026-12-15,high,Integrity identifier only; not an attachment-malware verdict. Observation date has day precision.
+CASE-02,message_sha256,df43448c2c42e1a441f2899e2f21c0d5b0d61717dd2a66a1136326961e3caec1,Acquired collection-message identifier,CASE-02-E01,2026-12-15,high,Integrity identifier only; not an attachment-malware verdict. Observation date has day precision.
+CASE-04,message_sha256,838f8bc2b572231862ebe4c7bc275bb608c247d211bcb5a0da54f2672971c8d4,Acquired collection-message identifier,CASE-04-E01,2026-12-15,high,Integrity identifier only; not an attachment-malware verdict. Observation date has day precision.
+CASE-07,message_sha256,7344171a1de0ffd49981af160cee6da5574fb770086c398f6186d7bc279eba7b,Acquired collection-message identifier,CASE-07-E01,2026-12-15,high,Integrity identifier only; not an attachment-malware verdict. Observation date has day precision.
+CASE-08,message_sha256,758430264f14ab630ec4ca9c233e96a97056650ef5be31cc486f1d6d68e82574,Acquired collection-message identifier,CASE-08-E01,2026-12-15,high,Integrity identifier only; not an attachment-malware verdict. Observation date has day precision.
+CASE-11,message_sha256,2c62400aa929004915ee79635364b9816c22a77061e7e2e61330c18b8bcb09be,Acquired collection-message identifier,CASE-11-E01,2026-12-15,high,Integrity identifier only; not an attachment-malware verdict. Observation date has day precision.
+CASE-12,message_sha256,5329b55b9607d5e996d232a028ea3b4e7a935fea61255298f28a6b6c52952c42,Acquired collection-message identifier,CASE-12-E01,2026-12-15,high,Integrity identifier only; not an attachment-malware verdict. Observation date has day precision.
+CASE-01,extension_id,inophibkolocpigmkhllfkdkiccjpggg,Actual store-link destination,CASE-01-E02,2026-12-15,high,Candidate extension ID; contents and ownership unverified.
+CASE-01,domain,handpay[.]com[.]cn,Sender domain context,CASE-01-E02,2026-12-15,high,Observed identity mismatch; ownership or compromise not established.
+CASE-02,domain,wizardstriker[.]com,Opaque promotional-link host,CASE-02-E02,2026-12-15,medium,Likely unsolicited promotion; final landing domain and phishing intent unconfirmed.
+CASE-04,domain,byunmedia[.]com,Gift-card and navigation redirect host,CASE-04-E02,2026-12-15,medium,Paths withheld; final destination unknown.
+CASE-04,domain,team-rituals[.]nl,Reply-To domain context,CASE-04-E02,2026-12-15,medium,Brand authorization and ownership unverified.
+CASE-04,domain,dutakatupmas[.]co[.]id,Envelope-sender domain context,CASE-04-E02,2026-12-15,medium,Contextual sender indicator; not proof of domain compromise.
+CASE-07,phone,1 (813) 543 3428,Message-supplied callback contact,CASE-07-E02,2026-12-15,high,Not called; ownership unverified; listed without a live dialing URI.
+CASE-12,domain,redirectoffertrack[.]com,Intermediate parcel-lure link host,CASE-12-E02,2026-12-15,high,Opaque tracking paths withheld; final destination not visited.
