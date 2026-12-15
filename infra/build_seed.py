@@ -16,7 +16,7 @@ import pycdlib
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC_DIRECTORIES = (".github", "checklist", "docs", "examples", "iocs", "reports", "templates", "tests", "tools", "infra")
-ALLOWED_SUFFIXES = {".md", ".py", ".txt", ".json", ".csv", ".sh", ".ps1", ".yml"}
+ALLOWED_SUFFIXES = {".md", ".py", ".txt", ".json", ".csv", ".sh", ".ps1", ".yml", ".png"}
 
 
 def payload():

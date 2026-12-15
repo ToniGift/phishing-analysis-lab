@@ -6,6 +6,7 @@ These are setup tools for a clean guest, separate from the dependency-free email
 - `guest-bootstrap.sh`: installs guest tools and the Xfce desktop, acquires official PDF-tool source at a recorded Git revision and an official offline CyberChef release, copies the project, runs synthetic tests, and records tool versions. Its cloud-init caller powers the new guest off afterward.
 - `build_project_iso.py`: packages an updated public checkout as a read-only transfer ISO. No private directory, samples, virtualenvs or credentials are included by the explicit file selection.
 - `Start-Lab.ps1`: runs the read-only host isolation audit before opening the VM's GUI.
+- `acquire_training_set.sh`: guest-only acquisition of twelve numbered collection messages at an explicit Git revision. It writes read-only evidence and a private SHA256/provenance manifest outside the checkout. It never parses or opens a message and does not determine case type; disconnect networking before reviewing the acquired evidence.
 
 The host setup dependency is `pycdlib==1.23.0`, installed in `private/host-tools` for this build. It is not required for normal triage or tests. Keep all VM images, setup ISOs and the local access file outside the repository and outside synchronized storage. No Guest Additions, shared host directories, clipboard integration, or NAT port forwarding are needed.
 

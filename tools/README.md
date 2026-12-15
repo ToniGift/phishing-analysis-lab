@@ -14,6 +14,13 @@ The tool retains duplicate Received and Authentication-Results headers in origin
 
 The extractor does not associate anchor display text with each href automatically, identify sender lookalikes, perform robust IOC validation, decode QR images, analyze macros, inspect file magic, or evaluate reputation. Review text URL punctuation against the original. Defanging can also alter dotted strings that are not IOCs. JSON still contains sensitive metadata and needs manual privacy review before any publication.
 
+`review_eml.py` adds private terminal review pages for headers, decoded body text, HTML anchor text versus href, URL candidates and attachment metadata. It refuses real evidence outside the Linux VirtualBox guest or when any non-loopback network adapter exists. Only the exact synthetic fixture path is allowed on the host. Output is defanged but still private: it does not automatically anonymize names or tokens. Scripts and styles are omitted from the text view; HTML and attachments are never rendered or executed.
+
+```bash
+python3 tools/review_eml.py ~/lab-private/samples/case-01.eml --page summary
+python3 tools/review_eml.py ~/lab-private/samples/case-01.eml --page urls
+```
+
 Use the tests for synthetic regression checks:
 
 ```bash

@@ -1,6 +1,6 @@
 # Validation record
 
-Date: 2026-12-14. Environment: Windows host, Python 3.12. Only locally authored harmless synthetic data was used. Ubuntu execution has not yet been verified.
+Date: 2026-12-14. Environments: Windows host with Python 3.12, local Ubuntu 24.04 LTS guest with Python 3.12.3, and hosted CI as recorded below. Only locally authored harmless synthetic data was used.
 
 Command: `python -m unittest discover -s tests -v`
 
@@ -21,6 +21,23 @@ Command: `python -m unittest discover -s tests -v`
 
 `python tools/smoke_test.py` also passed twelve synthetic end-to-end CLI scenarios, including credential and delivery lures, a payment-only BEC pattern, declared-versus-actual attachment type limitations, a QR-image placeholder, display text versus href, a tracking image, untrusted authentication passes, base64 text, a short link, and an ordinary message. These are parser exercises, not twelve investigations or automated phishing verdicts.
 
-`python tools/check_lab.py` repeats the tests, verifies local report links and demo hashes, and validates the real-case IOC register schema. A GitHub Actions workflow is configured for Windows and Ubuntu on Python 3.10, 3.12 and 3.14; those hosted runs have not happened because the repository is not published.
+`python tools/check_lab.py` repeats the tests, verifies local report links and demo hashes, and validates the real-case IOC register schema. A GitHub Actions workflow runs Windows and Ubuntu on Python 3.10, 3.12 and 3.14. See the [published Actions runs](https://github.com/ToniGift/phishing-analysis-lab/actions) for the status of each exact commit.
+
+Initial published commit `6536c42`: [all six matrix jobs passed](https://github.com/ToniGift/phishing-analysis-lab/actions/runs/49407140372). Each ran the fifteen regression tests and twelve CLI scenarios. This confirms hosted Windows/Ubuntu compatibility for those Python versions, separately from validation of the local VirtualBox guest.
 
 The CLI also generated [synthetic demonstration output](../examples/demo-output.json), which was compared with the fixture and the report. These tests do not establish exhaustive parsing, safe detonation, external reputation, or independent email authentication.
+
+## Local VirtualBox guest
+
+- Fifteen regression tests and twelve synthetic CLI scenarios passed inside the guest. The extraction code and test cases matched the initial published runtime; later documentation records the completed setup.
+- Tool command checks passed for `file`, ExifTool, olevba, PDFiD and pdf-parser. Xfce, LightDM and Epiphany were installed, along with an official offline CyberChef release.
+- Guest versions observed: Python 3.12.3, file 5.45, ExifTool 12.76, Xfce 4.18, LightDM 1.30.0 and Epiphany 46.5. PDF source revision, CyberChef release metadata and the Python package inventory are retained inside the guest.
+- The guest shut down cleanly after setup. A powered-off `clean-tools-installed` snapshot was saved and restored successfully.
+- After restore, the guest booted with no network adapter and the Xfce graphical login and desktop were verified.
+- `python tools/check_vm.py` passed all ten checks: clipboard, drag-and-drop, USB and remote display disabled; networking absent/disconnected; no shared folders or NAT forwarding; serial ports disabled; no setup ISO attached; baseline snapshot present.
+
+The serial setup log was used only for clean provisioning and synthetic checks, then serial output was disabled before evidence acquisition. No real emails or attachments were downloaded, rendered, executed or submitted to external providers.
+
+The post-restore test command and loopback-only network state were captured directly from the VM on 2026-12-14:
+
+![Synthetic tests passed inside the restored offline Ubuntu VM](screenshots/offline-tests.png)

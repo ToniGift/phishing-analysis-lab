@@ -1,15 +1,15 @@
 # CV wording
 
-## Use now — foundation complete, investigations pending
+## Use now — environment and tooling tested, investigations pending
 
 **Phishing Analysis Lab — Personal project, in progress | December 2026**
 
-- Built a Python tool for offline email triage, extracting MIME headers, defanged URLs, and SHA256 attachment hashes.
-- Created a reusable phishing triage checklist, investigation report template, and an isolated-VM setup guide; validated the workflow with synthetic email evidence.
+- Built and tested a Python tool for offline email triage, extracting MIME headers, defanged URLs, and SHA256 attachment hashes.
+- Configured an isolated Ubuntu analysis VM and a reusable triage/reporting workflow; validated the tool with 15 regression tests and 12 synthetic CLI scenarios across Windows and Ubuntu.
 
-Repository: add the actual public URL only after publication. The intended URL is `github.com/ToniGift/phishing-analysis-lab`; its existence and account access have not been verified.
+Repository: [github.com/ToniGift/phishing-analysis-lab](https://github.com/ToniGift/phishing-analysis-lab). The initial project has been published and verified; real-case investigations are still pending.
 
-These bullets describe the delivered project. Review and run the tool yourself before presenting it in an interview; explain any assistance honestly. Do not claim that the VM is configured yet.
+These bullets describe the delivered project. Review and run the tool yourself before presenting it in an interview; explain any assistance honestly. The twelve synthetic scenarios are tests, not twelve real phishing investigations.
 
 ## Replace after real investigations are completed
 

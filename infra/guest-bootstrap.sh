@@ -8,6 +8,7 @@ echo LAB_BOOTSTRAP_STARTED
 apt-get update
 apt-get install -y --no-install-recommends python3 python3-venv python3-pip git file libimage-exiftool-perl nano curl ca-certificates unzip xfce4 lightdm lightdm-gtk-greeter xserver-xorg xinit dbus-x11 mousepad epiphany-browser xterm fonts-dejavu-core
 systemctl disable --now ssh.service ssh.socket 2>/dev/null || true
+systemctl disable systemd-networkd-wait-online.service
 python3 -m venv /opt/phishing-lab-tools
 /opt/phishing-lab-tools/bin/python -m pip install oletools
 install -d -m 755 /opt/pdf-tools /opt/cyberchef

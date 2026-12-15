@@ -1,6 +1,8 @@
 # Isolated Ubuntu analysis VM
 
-**Status: guide prepared; setup has not been performed or verified.** Do this before acquiring a real sample. The current workspace is on OneDrive: keep raw evidence out of synchronized host folders.
+**Local status: provisioned and tested.** VM `Phishing-Analysis-Lab` uses Ubuntu 24.04 LTS, one vCPU, 3 GB RAM, and a 32 GB dynamically allocated disk. The guest passed fifteen regression tests, twelve synthetic CLI scenarios, and tool command checks. Its powered-off `clean-tools-installed` snapshot was saved and restored, and the host isolation audit passed. See [the test drive](test-drive.md) to use it and [provisioning notes](../infra/README.md) for the image checksum and CPU compatibility adjustment.
+
+The VM lives outside OneDrive in the user's local VirtualBox machine folder. No samples are preinstalled. The instructions below also explain how to reproduce a clean setup on another machine; keep raw evidence out of synchronized host folders.
 
 ## Create and isolate
 
