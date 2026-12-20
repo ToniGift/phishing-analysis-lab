@@ -144,3 +144,7 @@ The seven reports are static assessments. Final landing pages, redirect chains, 
 Office-macro, PDF-payload and QR-code investigations are not represented in this completed set. They remain future coverage, rather than findings invented to match an initial plan.
 
 Only sanitized reports, screenshots, scripts and defanged indicators are published. Raw emails, malicious attachments, private logs, credentials and VM images remain outside the public repository. See the [publication checklist](docs/publishing.md) and [reference documentation](docs/references.md).
+
+## License
+
+Original project code and documentation are available under the [MIT License](LICENSE). Third-party email content, third-party evidence and external assets retain their respective rights and are not licensed by this project.
