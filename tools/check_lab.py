@@ -31,7 +31,7 @@ def check_content():
         raise ValueError("Synthetic demo output has a stale message hash")
     if fixture_hash not in (ROOT / "examples" / "demo-report.md").read_text(encoding="utf-8"):
         raise ValueError("Synthetic report has a stale message hash")
-    cases = sorted((ROOT / "reports").glob("case-*.md"))
+    cases = sorted((ROOT / "reports" / "collection-cases").glob("case-*.md"))
     if len(cases) != 12:
         raise ValueError("Expected twelve real-case planning/report records")
     complete = {}
@@ -60,8 +60,36 @@ def check_content():
                 raise ValueError("IOC register refers to a case without a completed report")
             if row["indicator_type"] == "message_sha256" and row["defanged_value"] != complete[case_key]:
                 raise ValueError("IOC message identifier differs from its report SHA256")
+    # Personally received cases have distinct provenance and a separate count/register.
+    personal = {}
+    for path in sorted((ROOT / "reports" / "received-emails").glob("personal-*.md")):
+        report = path.read_text(encoding="utf-8")
+        if "**Status:** Complete" in report:
+            match = re.search(r"\*\*Original local export SHA256:\*\*\s+`([a-f0-9]{64})`", report)
+            if not match:
+                raise ValueError(f"Completed personal report {path.name} requires its original export SHA256")
+            personal[path.stem] = match.group(1)
+    personal_count = re.search(r"\b([0-9]+) completed personally received investigations?\b", readme)
+    if personal and (not personal_count or int(personal_count.group(1)) != len(personal)):
+        raise ValueError("README personally received count does not match completed personal reports")
+    for case_key, expected_hash in personal.items():
+        register = ROOT / "iocs" / f"{case_key}.csv"
+        with register.open(encoding="utf-8", newline="") as handle:
+            reader = csv.DictReader(handle)
+            if reader.fieldnames != ["case_id", "indicator_type", "defanged_value", "role", "evidence_id", "observed_at_utc", "confidence", "notes"]:
+                raise ValueError(f"Unexpected indicator register columns in {register.name}")
+            hashes = []
+            for row in reader:
+                if None in row or any(not value for key, value in row.items() if key != "notes"):
+                    raise ValueError(f"Incomplete row in {register.name}")
+                if row["case_id"].lower() != case_key or re.search(r"https?://", row["defanged_value"], re.I):
+                    raise ValueError(f"Unexpected case ID or live URL in {register.name}")
+                if row["indicator_type"] == "message_sha256":
+                    hashes.append(row["defanged_value"])
+            if hashes != [expected_hash]:
+                raise ValueError(f"Personal indicator register {register.name} must contain exactly the report's message hash")
     pending = sum("**Status:** Pending" in path.read_text(encoding="utf-8") for path in cases)
-    print(f"PASS content: {checked} local links, demo hashes, IOC/report consistency; {len(complete)}/12 complete, {pending}/12 pending.", flush=True)
+    print(f"PASS content: {checked} local links, demo hashes, IOC/report consistency; {len(complete)}/12 collection cases complete, {pending}/12 pending; {len(personal)} personally received complete.", flush=True)
 
 
 def main():

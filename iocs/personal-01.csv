@@ -1,0 +1,11 @@
+case_id,indicator_type,defanged_value,role,evidence_id,observed_at_utc,confidence,notes
+PERSONAL-01,message_sha256,443ca06e48d733b10b6835858fa10c77793c2d2f9e1d37ed3d7ba5d6cd3d1e5a,Original Gmail export integrity identifier,E01;E03;E05,2026-12-20,high,Message hash only; not a malicious-file verdict.
+PERSONAL-01,transfer_url,hxxps://www[.]swisstransfer[.]com/d/[transfer-token-withheld],Case-specific requested download,E06;E09,2026-12-20,high,Unverified remote file; token withheld and link not visited. Do not block the shared provider domain.
+PERSONAL-01,reply_to_mailbox,[local-part-withheld][@]gmail[.]com,Case-specific reply address,E05;E06,2026-12-20,high,Mailbox ownership and intent unverified; Gmail is not a blocklist indicator.
+PERSONAL-01,sender_address,noreply[@]swisstransfer[.]com,Authenticated service notification context,E05,2026-12-20,high,Gmail reports sender-domain authentication; no independent signature verification.
+PERSONAL-01,url_hostname,www[.]swisstransfer[.]com,Transfer service host,E06;E09,2026-12-20,high,1 URL candidate; contextual infrastructure.
+PERSONAL-01,url_hostname,infomaniak[.]com,Provider report-transfer host,E06;E09,2026-12-20,high,1 URL candidate; contextual infrastructure.
+PERSONAL-01,url_hostname,www[.]infomaniak[.]com,Provider website and footer destinations,E06;E09,2026-12-20,high,3 URL candidates; contextual infrastructure.
+PERSONAL-01,url_hostname,support[.]infomaniak[.]com,Provider support host,E06;E09,2026-12-20,high,1 URL candidate; contextual infrastructure.
+PERSONAL-01,url_hostname,storage5[.]infomaniak[.]com,Additional provider-domain host,E09,2026-12-20,high,3 URL candidates; exact roles and reputation not verified.
+PERSONAL-01,url_hostname,mail[.]storage[.]infomaniak[.]com,Additional provider-domain host,E09,2026-12-20,high,1 URL candidate; exact role and reputation not verified.

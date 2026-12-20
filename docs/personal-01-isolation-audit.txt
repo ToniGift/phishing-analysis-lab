@@ -1,0 +1,11 @@
+PASS: clipboard disabled
+PASS: drag and drop disabled
+PASS: USB controllers disabled
+PASS: remote display disabled
+PASS: all network adapters absent/disconnected
+PASS: no shared folders
+PASS: no NAT port forwarding
+PASS: serial ports disabled
+PASS: no setup/transfer ISO attached
+PASS: clean-tools-installed snapshot exists
+This configuration audit does not prove a guest OS or attachment is safe.

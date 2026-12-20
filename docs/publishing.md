@@ -23,7 +23,7 @@ git diff --check
 This directory is already a Git repository. Review and stage explicit portfolio paths rather than unrelated workspace content:
 
 ```bash
-git add README.md .gitignore .gitattributes .github checklist docs examples infra iocs reports templates tests tools
+git add README.md LICENSE .gitignore .gitattributes .github checklist docs examples infra iocs reports templates tests tools
 git diff --cached --stat
 git diff --cached
 ```

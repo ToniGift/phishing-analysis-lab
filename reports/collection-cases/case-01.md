@@ -37,7 +37,7 @@ The receiving system's trust boundary was not independently established. These a
 
 ## Evidence screenshot
 
-![Offline defanged URL evidence from the guest](../docs/screenshots/case01-url-review.png)
+![Offline defanged URL evidence from the guest](../../docs/screenshots/case01-url-review.png)
 
 E02 screenshot: the anchor href and a separate URL found in HTML text identify different store listings. No listing was opened or extension executed. E03 is the independently obtained official-vendor reference linked above.
 
