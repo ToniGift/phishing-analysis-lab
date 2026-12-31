@@ -6,7 +6,7 @@
 
 | Completed real investigations | Malicious social engineering | Suspicious | Pending collection cases |
 | :---: | :---: | :---: | :---: |
-| **8** | **4** | **4** | **5** |
+| **13** | **4** | **9** | **0** |
 
 Synthetic tests and demonstrations are not counted as investigations.
 
@@ -15,7 +15,7 @@ Synthetic tests and demonstrations are not counted as investigations.
 | Series | Progress | Provenance |
 | --- | --- | --- |
 | [Personally received emails](../reports/received-emails/README.md) | 1 completed; ongoing | Messages received in my own inbox, with original export provenance. |
-| [Collection investigations](../reports/collection-cases/README.md) | 7 of 12 completed | Curated real-world samples from a pinned Phishing Pot revision. |
+| [Collection investigations](../reports/collection-cases/README.md) | 12 of 12 completed | Curated real-world samples from a pinned Phishing Pot revision. |
 
 **Featured case:** [PERSONAL-01](../reports/received-emails/personal-01.md) documents a deceptive financial lure delivered through an authenticated file-transfer notification. [View evidence](evidence-gallery.md) and [indicators](../iocs/personal-01.csv).
 
