@@ -36,6 +36,12 @@ The message advertises “25 Golden Balls” and uses reward-oriented promotiona
 
 The offline body/anchor review showed defanged `woundsplay[.]com` promotional links, including a play-now style call to action. No URL was opened, redirected, or reputation-checked. No MIME attachment was established in the captured summary; no content was executed or externally scanned.
 
+## Evidence screenshot
+
+![CASE-10 offline review showing the candidate filename and message SHA256](../../docs/screenshots/case10-review-summary-full.png)
+
+This is the full local review capture. It contains raw header and routing details for local evidence review; the sanitized report text above remains the publication summary.
+
 ## Technique mapping
 
 **T1566.002 — Spearphishing Link**, provisional: the message directs the recipient to reward-oriented promotional links. Credential theft, malware, and victim interaction are not established.
