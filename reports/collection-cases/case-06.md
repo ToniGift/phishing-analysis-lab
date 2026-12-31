@@ -36,6 +36,12 @@ The message advertises a promo-code winner and directs the recipient to a casino
 
 Offline review showed multiple defanged `wizardstriker[.]com` anchors with “Get Bonus” and “Claim Your Throne Now” text. No URL was opened, redirected, or reputation-checked. No QR code or MIME attachment was established in the captured summary; no content was executed.
 
+## Evidence screenshot
+
+![CASE-06 individual offline review capture](../../docs/screenshots/case06-review-full.png)
+
+This full local capture is retained as case evidence and may contain raw header, URL and body details.
+
 ## Technique mapping
 
 **T1566.002 — Spearphishing Link**, provisional. The message delivers a promotional link lure; credential theft, malware, and victim action are not established.

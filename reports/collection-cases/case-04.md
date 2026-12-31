@@ -32,6 +32,12 @@ The actionable gift-card anchor and multiple navigation, account, privacy and un
 
 On 2026-12-15, an independently located [public spam analysis dated 2026-11-24](https://www.severint.net/2026/11/24/spam-warnung-1-000-e-reise-geschenkt-jetzt-sichern/) described the same redirect host and manufactured sender styling in a different promotion. This is contextual corroboration only, not a verdict on this exact message. No destination was visited or submitted for scanning.
 
+## Evidence screenshot
+
+![CASE-04 individual offline review capture](../../docs/screenshots/case04-review-full.png)
+
+This full local capture is retained as case evidence and may contain raw header and routing details.
+
 ## Technique mapping
 
 Provisional **T1566.002 — Spearphishing Link**: retail-brand persuasion directs the recipient to an off-brand link. Credential collection and payment requests on the final destination are unknown.

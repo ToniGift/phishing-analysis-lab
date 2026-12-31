@@ -38,7 +38,7 @@ The offline body/anchor review showed defanged `woundsplay[.]com` promotional li
 
 ## Evidence screenshot
 
-![CASE-10 offline review showing the candidate filename and message SHA256](../../docs/screenshots/case10-review-summary-full.png)
+![CASE-10 individual offline review capture](../../docs/screenshots/case10-review-full.png)
 
 This is the full local review capture. It contains raw header and routing details for local evidence review; the sanitized report text above remains the publication summary.
 

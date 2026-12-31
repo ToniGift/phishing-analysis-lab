@@ -29,6 +29,12 @@ The reported connecting hop and receiving trust boundary were not independently 
 
 The unusually large unsolicited cash consignment, claimed institutional authority, imminent door-step delivery and request for private contact details form a coherent fraud pretext. The body adds urgency by claiming it may deliver to the wrong address. No URL, attachment or MIME defect was reported. This is a diplomatic/consignment fraud pattern; it is not evidence that a business mailbox was compromised.
 
+## Evidence screenshot
+
+![CASE-08 individual offline review capture](../../docs/screenshots/case08-review-full.png)
+
+This full local capture is retained as case evidence and may contain raw header and routing details.
+
 ## Technique mapping
 
 Provisional parent [**T1598 — Phishing for Information**](https://attack.mitre.org/techniques/T1598/): the observed request is for actionable personal information through an email exchange. No link/attachment subtechnique or actor attribution is assigned; a later cyber-intrusion objective is unknown.

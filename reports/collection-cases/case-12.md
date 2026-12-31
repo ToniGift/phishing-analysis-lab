@@ -29,6 +29,12 @@ Original receiving trust and sender infrastructure were not independently verifi
 
 Relevant intermediate host: `redirectoffertrack[.]com`. All observed delivery/tracking anchors use long opaque paths on that host; those paths and the parcel identifier are withheld publicly. The body contains a literal `[date]` placeholder in the payment deadline, adds a return-to-sender threat, and mixes UPS and FedEx branding. No attachments or MIME defects were reported. No redirect was expanded, payment page viewed, or URL submitted to a scanner; the final destination and fields collected remain unknown.
 
+## Evidence screenshot
+
+![CASE-12 individual offline review capture](../../docs/screenshots/case12-review-full.png)
+
+This full local capture is retained as case evidence and may contain raw header and routing details.
+
 ## Technique mapping
 
 **T1566.002 — Spearphishing Link**: a carrier-themed email directs the recipient to off-brand links in support of a fee/address-confirmation pretext. Card-data theft and successful user interaction are not established.

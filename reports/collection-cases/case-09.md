@@ -36,6 +36,12 @@ The message asks a question about 400 free spins and promotes “SPINRISE” / �
 
 Offline review showed multiple defanged `hoopsgamezone[.]com` anchors for “SPINRISE”, “CANADA PREMIUM”, and “Claim Free Spins”. No URL was opened or reputation-checked. No MIME attachment was established in the captured summary; no content was executed.
 
+## Evidence screenshot
+
+![CASE-09 individual offline review capture](../../docs/screenshots/case09-review-full.png)
+
+This full local capture is retained as case evidence and may contain raw header, URL and body details.
+
 ## Technique mapping
 
 **T1566.002 — Spearphishing Link**, provisional. The observed delivery is a reward/promotion link lure; credential theft and victim action are not established.

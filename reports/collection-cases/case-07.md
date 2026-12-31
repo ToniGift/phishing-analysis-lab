@@ -29,6 +29,12 @@ Authentication is receiver-reported from an anonymized collection copy; signatur
 
 The body switches to generic “Cyber Security Support,” lists an active premium plan, and uses an unauthorized-charge concern to induce a callback. Message-supplied contact: `+1 (813) 543 3428` — not called or independently attributed. No attachments or MIME defects were reported; do not infer a PDF from the subject. Customer details, case identifiers and the physical footer address are withheld publicly.
 
+## Evidence screenshot
+
+![CASE-07 individual offline review capture](../../docs/screenshots/case07-review-full.png)
+
+This full local capture is retained as case evidence and may contain raw header and routing details.
+
 ## Technique mapping
 
 Parent **T1566 — Phishing**, as a provisional callback-lure mapping. [T1566.004](https://attack.mitre.org/techniques/T1566/004/) may become relevant if a call attempts system access; no voice interaction, remote tool installation or attachment delivery was observed.

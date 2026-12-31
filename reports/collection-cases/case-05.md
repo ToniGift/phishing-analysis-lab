@@ -36,6 +36,12 @@ The message advertises a 150-free-chance offer, a 100% bonus up to $750, and 200
 
 The offline body/anchor review showed defanged `woundsplay[.]com` promotional links and bonus language. No URL was opened or reputation-checked. The captured summary did not establish a PDF or other MIME attachment; no attachment was executed or externally scanned.
 
+## Evidence screenshot
+
+![CASE-05 individual offline review capture](../../docs/screenshots/case05-review-full.png)
+
+This full local capture is retained as case evidence and may contain raw header, URL and body details.
+
 ## Technique mapping
 
 **T1566.002 — Spearphishing Link**, provisional. The delivery pattern is a reward lure with promotional links; malware and credential theft are not established.

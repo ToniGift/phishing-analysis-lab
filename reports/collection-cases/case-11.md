@@ -31,6 +31,12 @@ The observed host ends in `us-central1[.]run[.]app`, a shared cloud-service suff
 
 The body lists draw dates, prize tiers, official-looking terms/copyright text and a `Quero Participar` button. It is an invitation to register, not evidence that the recipient already won. The button's `cid` parameter includes the collection's anonymized recipient address, illustrating why even defanged URLs need privacy review. No attachments or MIME defects were reported. No landing page, redirect chain, reputation report or registration/DNS history was checked.
 
+## Evidence screenshot
+
+![CASE-11 individual offline review capture](../../docs/screenshots/case11-review-full.png)
+
+This full local capture is retained as case evidence and may contain raw header and routing details.
+
 ## Technique mapping
 
 Provisional **T1566.002 — Spearphishing Link**, limited to the suspected brand-impersonation/link-delivery pattern. Actual data harvesting or an adversarial endpoint is unconfirmed.

@@ -36,6 +36,12 @@ The message advertises 300 free spins and links to a casino-style promotion. The
 
 Offline review exposed multiple defanged `woundsplay[.]com` anchors, including sign-up/play and search-style paths. No URL was opened, redirected, or reputation-checked. No attachment was established from the captured summary; attachment execution and external scanning were not performed.
 
+## Evidence screenshot
+
+![CASE-03 individual offline review capture](../../docs/screenshots/case03-review-full.png)
+
+This full local capture is retained as case evidence and may contain raw header, URL and body details.
+
 ## Technique mapping
 
 **T1566.002 — Spearphishing Link**, provisional: the message directs the recipient to promotional links. Credential theft, malware, and victim interaction are not established.

@@ -32,6 +32,12 @@ The message advertises a Union Jackpots deposit bonus using the code `UNJ1` and 
 - Visible copy requests a deposit, advertises a 400% bonus and free spins, and supplies terms. These are promotional claims, not independently verified offers.
 - No attachments or MIME defects were reported. Existing reputation reports, registration information and landing pages were not checked. No URL was opened or submitted for scanning.
 
+## Evidence screenshot
+
+![CASE-02 individual offline review capture](../../docs/screenshots/case02-review-full.png)
+
+This full local capture is retained as case evidence and may contain raw header and routing details.
+
 ## Technique mapping
 
 **No confirmed ATT&CK mapping.** Promotional links alone do not establish an adversary phishing technique. T1566.002 would be appropriate only if further evidence established deceptive link delivery for adversarial access.
