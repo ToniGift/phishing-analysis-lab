@@ -41,9 +41,14 @@ The same isolated workflow was already used for these collection cases. Their re
 | --- | --- | --- |
 | CASE-01 | [Crypto-wallet extension impersonation](../reports/collection-cases/case-01.md) | Complete |
 | CASE-02 | [Casino deposit promotion](../reports/collection-cases/case-02.md) | Complete |
+| CASE-03 | [Casino free-spins promotion](../reports/collection-cases/case-03.md) | Complete |
 | CASE-04 | [Gift-card lure](../reports/collection-cases/case-04.md) | Complete |
+| CASE-05 | [Casino free-chance promotion](../reports/collection-cases/case-05.md) | Complete |
+| CASE-06 | [Casino promo-code lure](../reports/collection-cases/case-06.md) | Complete |
 | CASE-07 | [Security-renewal callback](../reports/collection-cases/case-07.md) | Complete |
 | CASE-08 | [Diplomatic-agent pretext](../reports/collection-cases/case-08.md) | Complete |
+| CASE-09 | [Casino free-spins promotion](../reports/collection-cases/case-09.md) | Complete |
+| CASE-10 | [Casino golden-balls promotion](../reports/collection-cases/case-10.md) | Complete |
 | CASE-11 | [Visa-themed prize registration](../reports/collection-cases/case-11.md) | Complete |
 | CASE-12 | [Parcel customs-fee lure](../reports/collection-cases/case-12.md) | Complete |
 | PERSONAL-01 | [Personally received financial lure](../reports/received-emails/personal-01.md) | Complete, separate provenance |
