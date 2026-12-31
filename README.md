@@ -10,7 +10,7 @@ Offline email forensics, evidence-led triage and incident-response documentation
 
 | Real emails assessed | Malicious lures | Suspicious assessments | Synthetic validation |
 | :---: | :---: | :---: | :---: |
-| **12** | **8** | **4** | **15 tests + 12 CLI scenarios** |
+| **13** | **4** | **9** | **15 tests + 12 CLI scenarios** |
 
 ## Investigations
 
