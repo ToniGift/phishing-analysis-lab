@@ -46,6 +46,6 @@ The post-restore test command and loopback-only network state were captured dire
 
 On 2026-12-15, CASE-01, CASE-02, CASE-04, CASE-07, CASE-08, CASE-11 and CASE-12 were reviewed inside the offline guest. Their source revision and acquired-message SHA256 values are recorded in each report. These seven messages had no attachments; attachment-tool availability and synthetic attachment-hashing tests must not be presented as real malicious-attachment analysis.
 
-The public [CASE-01 URL screenshot](screenshots/case01-url-review.png) shows defanged static evidence only. Recipient identities, private routing values and sensitive tracking strings are excluded from published evidence. Five case slots remain pending.
+The public [CASE-01 URL screenshot](screenshots/case01-url-review.png) shows defanged static evidence only. Recipient identities, private routing values and sensitive tracking strings are excluded from published evidence. All twelve collection case slots are now complete; their private screenshots remain outside the public repository pending privacy review.
 
 Publication checks now require the README completion count to match completed reports, a valid 64-character message hash in every completed report, and consistency between report hashes and the indicator register.

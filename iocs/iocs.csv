@@ -14,3 +14,18 @@ CASE-04,domain,team-rituals[.]nl,Reply-To domain context,CASE-04-E02,2026-12-15,
 CASE-04,domain,dutakatupmas[.]co[.]id,Envelope-sender domain context,CASE-04-E02,2026-12-15,medium,Contextual sender indicator; not proof of domain compromise.
 CASE-07,phone,1 (813) 543 3428,Message-supplied callback contact,CASE-07-E02,2026-12-15,high,Not called; ownership unverified; listed without a live dialing URI.
 CASE-12,domain,redirectoffertrack[.]com,Intermediate parcel-lure link host,CASE-12-E02,2026-12-15,high,Opaque tracking paths withheld; final destination not visited.
+CASE-03,message_sha256,7afaf19e99c85e7977df8590441fb09111abf841ee3b1ef8e8072f47b4330eeb,Acquired collection-message identifier,CASE-03-E01,2026-12-31,high,Integrity identifier only; not a malware verdict. Observation date has day precision.
+CASE-03,domain,kiofrozenkings2501[.]onmicrosoft[.]com,Envelope/sender domain context,CASE-03-E02,2026-12-31,high,Receiver-authenticated context; ownership or compromise not established.
+CASE-03,domain,woundsplay[.]com,Promotional-link host,CASE-03-E02,2026-12-31,medium,No URL opened; final destination and intent unconfirmed.
+CASE-05,message_sha256,9f65b183fc001af8f7115288e86fb6e23f374a5d62f52b0793280c8b3f03ea70,Acquired collection-message identifier,CASE-05-E01,2026-12-31,high,Integrity identifier only; not a malware verdict. Observation date has day precision.
+CASE-05,domain,azsgameterion04[.]onmicrosoft[.]com,Envelope/sender domain context,CASE-05-E02,2026-12-31,high,Receiver-authenticated context; ownership or compromise not established.
+CASE-05,domain,woundsplay[.]com,Promotional-link host,CASE-05-E02,2026-12-31,medium,No URL opened; final destination and intent unconfirmed.
+CASE-06,message_sha256,f539196ed30c62ade31e55f92849be2cb747e3e12d44da3c7e2746d963bee238,Acquired collection-message identifier,CASE-06-E01,2026-12-31,high,Integrity identifier only; not a malware verdict. Observation date has day precision.
+CASE-06,domain,ghjkgridironpicksin02[.]onmicrosoft[.]com,Envelope/sender domain context,CASE-06-E02,2026-12-31,high,Receiver-authenticated context; ownership or compromise not established.
+CASE-06,domain,wizardstriker[.]com,Promotional-link host,CASE-06-E02,2026-12-31,medium,No URL opened; final destination and intent unconfirmed.
+CASE-09,message_sha256,1a61bb308f4c4a23e86f59e5c1c6a8d9271a65a59706ddabf676e727d28fe6fe,Acquired collection-message identifier,CASE-09-E01,2026-12-31,high,Integrity identifier only; not a malware verdict. Observation date has day precision.
+CASE-09,domain,ezagameraosin02[.]onmicrosoft[.]com,Envelope/sender domain context,CASE-09-E02,2026-12-31,high,Receiver-authenticated context; ownership or compromise not established.
+CASE-09,domain,hoopsgamezone[.]com,Promotional-link host,CASE-09-E02,2026-12-31,medium,No URL opened; final destination and intent unconfirmed.
+CASE-10,message_sha256,2f578d9624d7e89a9b0898727ac375ba158d30f4ecaac85d43c7fde41eb771c8,Acquired collection-message identifier,CASE-10-E01,2026-12-31,high,Integrity identifier only; not a malware verdict. Observation date has day precision.
+CASE-10,domain,gbnfrostbornwarriors02[.]onmicrosoft[.]com,Envelope/sender domain context,CASE-10-E02,2026-12-31,high,Receiver-authenticated context; ownership or compromise not established.
+CASE-10,domain,woundsplay[.]com,Promotional-link host,CASE-10-E02,2026-12-31,medium,No URL opened; final destination and intent unconfirmed.

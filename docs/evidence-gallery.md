@@ -29,6 +29,24 @@ The complete [SwissTransfer financial-lure investigation](../reports/received-em
 
 The actual browser-extension href identifies a different listing from the vendor-referenced extension described in the message text. An independently located [OKX help page](https://www.okx.com/en-au/help/how-do-i-buy-nfts) identifies the vendor-referenced extension. This demonstrates a destination discrepancy, not extension behavior; neither the conflicting listing nor its code was executed. See the [complete report](../reports/collection-cases/case-01.md).
 
+## CASE-02 — offline header review
+
+![CASE-02 full offline header review](screenshots/case02-review-headers-full.png)
+
+The full local capture shows the offline header review, candidate filename and matching message hash. Sender addresses, routing details, message IDs, URLs and body content remain in this local capture; see the [complete CASE-02 report](../reports/collection-cases/case-02.md) for the sanitized findings and limitations.
+
+## CASE-07 — offline header review
+
+![CASE-07 full offline header review](screenshots/case07-review-headers-full.png)
+
+The full local capture shows the offline header review, candidate filename and matching message hash. Sender addresses, routing details, message IDs, URLs and body content remain in this local capture; see the [complete CASE-07 report](../reports/collection-cases/case-07.md) for the sanitized findings and limitations.
+
+## CASE-10 — offline summary review
+
+![CASE-10 full offline summary review](screenshots/case10-review-summary-full.png)
+
+The full local capture shows the offline summary review, candidate filename and matching message hash. Sender addresses, routing details, message IDs, URLs and body content remain in this local capture; see the [complete CASE-10 report](../reports/collection-cases/case-10.md) for the sanitized findings and limitations.
+
 ## Offline validation
 
 ![Captured synthetic regression and CLI verification in the isolated guest](screenshots/offline-tests.png)

@@ -4,13 +4,13 @@
 
 Offline email forensics, evidence-led triage and incident-response documentation. Investigating real messages without executing attachments or visiting suspicious links.
 
-[Investigations](reports/README.md) | [Evidence gallery](docs/evidence-gallery.md) | [Response playbook](docs/phishing-response-playbook.md) | [Lab & tooling](docs/lab-overview.md)
+[Investigations](reports/README.md) | [Evidence gallery](docs/evidence-gallery.md) | [Response playbook](docs/phishing-response-playbook.md) | [Lab & tooling](docs/lab-overview.md) | [Case review runbook](docs/case-review-runbook.md)
 
 ---
 
 | Real emails assessed | Malicious lures | Suspicious assessments | Synthetic validation |
 | :---: | :---: | :---: | :---: |
-| **8** | **4** | **4** | **15 tests + 12 CLI scenarios** |
+| **12** | **8** | **4** | **15 tests + 12 CLI scenarios** |
 
 ## Investigations
 
@@ -18,8 +18,8 @@ Two separate case series, with independent provenance and progress.
 
 | [Personally received emails](reports/received-emails/README.md) | [Collection investigations](reports/collection-cases/README.md) |
 | --- | --- |
-| **1 completed personally received investigation** | **Status: 7/12 real-world email investigations completed** |
-| Ongoing casebook of suspicious emails received in my own inbox. | Real-world messages acquired from the Phishing Pot collection. Five remain pending. |
+| **1 completed personally received investigation** | **Status: 12/12 real-world email investigations completed** |
+| Ongoing casebook of suspicious emails received in my own inbox. | Real-world messages acquired from the Phishing Pot collection. All twelve planned cases are complete. |
 | [Browse personal cases](reports/received-emails/README.md) | [Browse collection cases](reports/collection-cases/README.md) |
 
 ### Featured: [PERSONAL-01 - SwissTransfer financial lure](reports/received-emails/personal-01.md)

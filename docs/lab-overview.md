@@ -82,7 +82,7 @@ The original sample is intentionally not distributed. The private reviewer check
 | Path | Contents |
 | --- | --- |
 | [Personally received reports](../reports/received-emails/README.md) | Ongoing investigations of emails received directly by the analyst |
-| [Collection reports](../reports/collection-cases/README.md) | Seven completed collection reports and five pending records |
+| [Collection reports](../reports/collection-cases/README.md) | Twelve completed collection reports and no pending records |
 | [Indicator registers](../iocs) | Case-specific observations and contextual infrastructure; not a blocklist |
 | [Checklist](../checklist) and [templates](../templates) | Reusable triage, case report and evidence-log formats |
 | [Examples](../examples) | Harmless synthetic demonstration |

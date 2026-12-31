@@ -8,7 +8,7 @@
 - Built and tested a Python offline triage tool, with 15 regression tests and 12 synthetic CLI scenarios; created a reusable phishing response playbook and privacy-reviewed evidence reports.
 - Assessed a malicious financial lure delivered via an authentication-passing file-transfer notification, distinguishing a remotely offered PDF from an actual MIME attachment and unverified payload behavior.
 
-Repository: [github.com/ToniGift/phishing-analysis-lab](https://github.com/ToniGift/phishing-analysis-lab). The initial project has previously been published; the new personal investigation and rewritten README are local project updates pending publication. Five collection case slots remain pending.
+Repository: [github.com/ToniGift/phishing-analysis-lab](https://github.com/ToniGift/phishing-analysis-lab). The initial project has previously been published; the personal investigation, twelve collection reports, and documentation updates are local project changes pending publication.
 
 These bullets describe the delivered project. Review and run the tool yourself before presenting it in an interview; explain any assistance honestly. The twelve synthetic scenarios are tests, not twelve real phishing investigations.
 
